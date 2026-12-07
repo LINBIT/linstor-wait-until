@@ -1,5 +1,5 @@
-github.com/LINBIT/golinstor v0.65.4 h1:RkeUsPa8kWh1jBxQU1EBhGI1DPg3iQChIsKjzLN39rs=
-github.com/LINBIT/golinstor v0.65.4/go.mod h1:LrjAIoiOeyrfkQpWNHuAvwMSGPD9ISDZMUekSQ4i/V0=
+github.com/LINBIT/golinstor v0.66.0 h1:IhSjYipLEiygqOHNcNsw7dZIYsId2Jp29C69tE/5znI=
+github.com/LINBIT/golinstor v0.66.0/go.mod h1:LrjAIoiOeyrfkQpWNHuAvwMSGPD9ISDZMUekSQ4i/V0=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/donovanhide/eventsource v0.0.0-20210830082556-c59027999da0 h1:C7t6eeMaEQVy6e8CarIhscYQlNmw5e3G36y7l7Y21Ao=
 github.com/donovanhide/eventsource v0.0.0-20210830082556-c59027999da0/go.mod h1:56wL82FO0bfMU5RvfXoIwSOP2ggqqxT+tAfNEIyxuHw=
